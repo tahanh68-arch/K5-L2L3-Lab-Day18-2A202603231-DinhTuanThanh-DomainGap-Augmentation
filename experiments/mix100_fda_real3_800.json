@@ -1,0 +1,19 @@
+{
+  "note": "Gi? c?u h?nh mix100_fda_real3 v? t?ng t? 400 l?n 800 b??c ?? ki?m tra t?c ??ng c?a th?i l??ng h?c v? xu h??ng loss.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda"
+  },
+  "iterations": 800,
+  "imgsz": 480,
+  "freeze": 10
+}

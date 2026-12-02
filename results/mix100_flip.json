@@ -1,0 +1,82 @@
+{
+  "name": "mix100_flip",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Gi? c?ng 100 ?nh synthetic v? th?m l?t ngang x?c su?t 0.5 ?? ki?m tra kh? n?ng t?ng qu?t theo h??ng.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 94,
+  "labels": "3a46220c1662",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 18,
+        "tp": 5,
+        "fp": 6,
+        "ap50": 30.1,
+        "recall": 27.8,
+        "precision": 45.5
+      },
+      "car": {
+        "support": 104,
+        "tp": 63,
+        "fp": 17,
+        "ap50": 71.1,
+        "recall": 60.6,
+        "precision": 78.8
+      },
+      "all": {
+        "support": 122,
+        "tp": 68,
+        "fp": 23,
+        "ap50": 50.6,
+        "recall": 55.7,
+        "precision": 74.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 2,
+        "ap50": 98.6,
+        "recall": 96.2,
+        "precision": 92.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 2,
+        "ap50": 99.3,
+        "recall": 97.9,
+        "precision": 95.9
+      }
+    }
+  }
+}

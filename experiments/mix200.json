@@ -1,0 +1,13 @@
+{
+  "note": "Th?m 200 ?nh synthetic ban ng?y ?? t?ng d? li?u nh?ng gi? ?i?u ki?n ?nh s?ng g?n ?nh th?t.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "night": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

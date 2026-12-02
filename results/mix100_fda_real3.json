@@ -1,0 +1,86 @@
+{
+  "name": "mix100_fda_real3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "T? mix100_fda t?ng l?p ?nh th?t t? 1 l?n 3, gi? nguy?n synthetic v? augmentation ?? gi?m s? l?n ?t c?a mi?n m? ph?ng.",
+    "real": 3,
+    "synth": {
+      "count": 100,
+      "night": 0
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 94,
+  "labels": "3a46220c1662",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 18,
+        "tp": 4,
+        "fp": 8,
+        "ap50": 28.2,
+        "recall": 22.2,
+        "precision": 33.3
+      },
+      "car": {
+        "support": 104,
+        "tp": 60,
+        "fp": 16,
+        "ap50": 67.4,
+        "recall": 57.7,
+        "precision": 78.9
+      },
+      "all": {
+        "support": 122,
+        "tp": 64,
+        "fp": 24,
+        "ap50": 47.8,
+        "recall": 52.5,
+        "precision": 72.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 2,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 92.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 95.9
+      }
+    }
+  }
+}

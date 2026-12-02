@@ -1,0 +1,19 @@
+{
+  "note": "T? mix100_fda t?ng l?p ?nh th?t t? 1 l?n 3, gi? nguy?n synthetic v? augmentation ?? gi?m s? l?n ?t c?a mi?n m? ph?ng.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

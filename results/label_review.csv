@@ -1,0 +1,61 @@
+split,image,original_box_index,action,class,old_xyxy,new_xyxy,reason
+test,r011.jpg,2,delete,person,"[235, 147, 243, 171]",,Ng??i ?ang ?i xe ??p
+test,r011.jpg,3,delete,person,"[262, 146, 270, 172]",,Ng??i ?ang ?i xe ??p
+test,r011.jpg,7,delete,person,"[332, 130, 352, 179]",,Ng??i ?ang ?i xe ??p
+test,r011.jpg,9,delete,person,"[288, 139, 302, 176]",,Ng??i ?ang ?i xe ??p
+test,r012.jpg,3,delete,person,"[79, 141, 93, 181]",,Ng??i ?ang ?i xe ??p
+test,r014.jpg,1,delete,person,"[58, 153, 68, 172]",,Ng??i ?ang ?i xe ??p
+test,r018.jpg,2,delete,person,"[66, 151, 77, 171]",,Ng??i ?ang ?i xe ??p
+test,r019.jpg,9,delete,car,"[0, 274, 182, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+test,r024.jpg,8,delete,car,"[227, 141, 236, 161]",,Box tr?ng ho?c box kh?ng t??ng ?ng m?t xe ri?ng nh?n th?y
+test,r025.jpg,2,delete,person,"[50, 150, 66, 180]",,Ng??i ?ang ?i xe ??p
+test,r027.jpg,3,delete,person,"[364, 147, 377, 178]",,Ng??i ?ang ?i xe ??p
+test,r028.jpg,2,delete,car,"[340, 140, 448, 191]",,Box tr?ng ho?c box kh?ng t??ng ?ng m?t xe ri?ng nh?n th?y
+test,r028.jpg,7,delete,car,"[275, 153, 316, 177]",,Box tr?ng ho?c box kh?ng t??ng ?ng m?t xe ri?ng nh?n th?y
+test,r028.jpg,12,delete,car,"[15, 143, 27, 173]",,Box tr?ng ho?c box kh?ng t??ng ?ng m?t xe ri?ng nh?n th?y
+test,r028.jpg,13,delete,car,"[95, 155, 131, 172]",,Box tr?ng ho?c box kh?ng t??ng ?ng m?t xe ri?ng nh?n th?y
+test,r028.jpg,15,delete,person,"[28, 144, 42, 173]",,Ng??i ?ang ?i xe ??p
+test,r029.jpg,0,delete,person,"[321, 135, 347, 185]",,Ng??i ?ang ?i xe ??p
+test,r030.jpg,2,delete,car,"[3, 273, 228, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+test,r031.jpg,3,delete,person,"[380, 136, 398, 176]",,Ng??i ?ang ?i xe ??p
+test,r032.jpg,7,adjust,car,"[408, 142, 471, 162]","[437, 142, 471, 162]",Box s?t ph?n nh?n th?y; t?ch kh?i v?t th? b?n c?nh ho?c bao ?? ng??i
+test,r033.jpg,2,delete,person,"[26, 149, 43, 190]",,Ng??i ?ang ?i xe ??p
+test,r034.jpg,1,delete,person,"[117, 144, 128, 175]",,Ng??i ?ang ?i xe ??p
+train,r045.jpg,7,delete,car,"[171, 268, 427, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r047.jpg,5,delete,car,"[76, 269, 344, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r047.jpg,6,delete,car,"[0, 269, 243, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r049.jpg,3,delete,car,"[63, 269, 330, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r050.jpg,2,delete,car,"[29, 269, 295, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r050.jpg,3,delete,car,"[171, 269, 438, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r053.jpg,2,delete,car,"[122, 270, 391, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r053.jpg,3,delete,car,"[29, 270, 296, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r054.jpg,4,delete,car,"[212, 269, 419, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r054.jpg,5,delete,car,"[61, 268, 296, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r056.jpg,1,delete,car,"[3, 270, 253, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r056.jpg,2,delete,car,"[87, 269, 356, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r058.jpg,5,adjust,person,"[342, 144, 353, 164]","[339, 126, 355, 164]",Box s?t ph?n nh?n th?y; t?ch kh?i v?t th? b?n c?nh ho?c bao ?? ng??i
+train,r058.jpg,6,delete,car,"[51, 271, 320, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r058.jpg,7,delete,car,"[161, 271, 427, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r058.jpg,8,delete,car,"[160, 140, 177, 149]",,Box tr?ng ho?c box kh?ng t??ng ?ng m?t xe ri?ng nh?n th?y
+train,r058.jpg,,add,person,,"[325, 124, 340, 163]",B? sung ng??i ?i b? b? b? s?t tr?n v?ch qua ???ng
+train,r058.jpg,,add,person,,"[367, 126, 379, 163]",B? sung ng??i ?i b? b? b? s?t tr?n v?ch qua ???ng
+train,r058.jpg,,add,person,,"[375, 122, 388, 162]",B? sung ng??i ?i b? b? b? s?t tr?n v?ch qua ???ng
+train,r060.jpg,1,delete,car,"[40, 268, 308, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r061.jpg,2,delete,car,"[42, 270, 304, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r061.jpg,3,delete,car,"[147, 269, 411, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r062.jpg,2,delete,car,"[40, 267, 307, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r062.jpg,3,delete,car,"[160, 266, 426, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r064.jpg,6,delete,car,"[47, 268, 308, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r064.jpg,7,delete,car,"[172, 268, 438, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r066.jpg,2,delete,car,"[76, 268, 342, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r066.jpg,3,delete,car,"[1, 268, 244, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r067.jpg,4,delete,person,"[325, 135, 334, 162]",,Ng??i ?ang ?i xe ??p
+train,r067.jpg,5,delete,car,"[160, 268, 426, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r067.jpg,6,delete,car,"[64, 268, 330, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r068.jpg,9,delete,car,"[70, 269, 312, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r068.jpg,10,delete,car,"[214, 270, 419, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r069.jpg,12,delete,car,"[126, 268, 390, 300]",,Nh?n nh?m ph?n n?p capo xe g?n camera
+train,r071.jpg,1,delete,person,"[437, 129, 455, 169]",,Ng??i ?ang ?i xe ??p
+train,r073.jpg,4,delete,person,"[445, 127, 463, 173]",,Ng??i ?ang ?i xe ??p
+train,r077.jpg,5,delete,car,"[454, 132, 480, 175]",,Box tr?ng ho?c box kh?ng t??ng ?ng m?t xe ri?ng nh?n th?y
+train,r077.jpg,6,delete,car,"[227, 124, 287, 173]",,Box tr?ng ho?c box kh?ng t??ng ?ng m?t xe ri?ng nh?n th?y
